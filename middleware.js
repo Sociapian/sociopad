@@ -54,6 +54,7 @@ function loginPageHtml(errorMessage = '') {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
     <title>SocioPlayPad — Access Protected</title>
     <style>
       * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -176,6 +177,7 @@ export default async function middleware(request) {
         headers: {
           'content-type': 'text/html; charset=utf-8',
           'cache-control': 'no-store',
+          'x-robots-tag': 'noindex, nofollow, noarchive',
         },
       });
     }
@@ -208,6 +210,7 @@ export default async function middleware(request) {
       headers: {
         'content-type': 'text/html; charset=utf-8',
         'cache-control': 'no-store',
+        'x-robots-tag': 'noindex, nofollow, noarchive',
       },
     });
   }
@@ -217,6 +220,7 @@ export default async function middleware(request) {
     headers: {
       'content-type': 'text/plain; charset=utf-8',
       'cache-control': 'no-store',
+      'x-robots-tag': 'noindex, nofollow, noarchive',
     },
   });
 }
