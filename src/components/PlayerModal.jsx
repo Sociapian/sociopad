@@ -4,7 +4,6 @@ import { sfx } from '../utils/sound';
 import PuzzleEngine from '../games/PuzzleEngine';
 import QuizEngine from '../games/QuizEngine';
 import VideoStoryPlayer from '../games/VideoStoryPlayer';
-import LudoGame from '../games/LudoGame';
 import PhaserHost from '../games/phaser/PhaserHost';
 import { getPhaserSceneCreator } from '../games/phaser/sceneRouter';
 import ThreeRunnerGame from '../games/ThreeRunnerGame';
@@ -120,15 +119,11 @@ export default function PlayerModal({ item, bestScore, onClose, onScore }) {
           {!item.embedUrl && item.type === 'video' && (
             <VideoStoryPlayer key={item.id} item={item} onScore={onScore} />
           )}
-          {!item.embedUrl && item.type === 'game' && item.id === 'playpad-ludo' && (
-            <LudoGame key={item.id} item={item} onScore={onScore} />
-          )}
           {!item.embedUrl && item.type === 'game' && item.engine === 'three3d' && (
             <ThreeRunnerGame key={item.id} item={item} onScore={onScore} />
           )}
           {!item.embedUrl &&
             item.type === 'game' &&
-            item.id !== 'playpad-ludo' &&
             item.engine !== 'three3d' && (
               <PhaserHost
                 key={item.id}

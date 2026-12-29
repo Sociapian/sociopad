@@ -1,13 +1,13 @@
 export const HERO_SLIDES = [
   {
     id: 'slide-1',
-    badge: 'FEATURED GAME',
-    title: 'Playpad Ludo & Arcade',
-    subtitle: 'Roll the dice, dodge asteroids, and set new high scores right in your browser!',
-    cta: 'Play Ludo Now',
-    targetId: 'playpad-ludo',
+    badge: 'FEATURED 3D GAME',
+    title: 'Rocket Run 3D & Arcade',
+    subtitle: 'Dodge asteroids in 3D space, stack sky-high towers, and set new high scores right in your browser!',
+    cta: 'Play Rocket Run 3D',
+    targetId: 'rocket-run',
     gradient: 'from-[#5B21B6] via-[#7C3AED] to-[#EC4899]',
-    accentEmoji: '🎲',
+    accentEmoji: '🚀',
   },
   {
     id: 'slide-2',
@@ -211,19 +211,6 @@ export const GAMES = [
     bg: 'from-[#EA580C] to-[#FACC15]',
     description: '3D neon highway racer! Weave & jump over barriers.',
     controls: 'Mouse / A-D / Arrows • Space to Jump',
-  },
-  {
-    id: 'playpad-ludo',
-    title: 'Playpad Ludo',
-    category: 'games',
-    subCategory: 'logic',
-    type: 'game',
-    badge: '2D Board',
-    span: 'col-span-2 row-span-1',
-    featured: true,
-    bg: 'from-[#9333EA] via-[#EC4899] to-[#F59E0B]',
-    description: 'Play vs-CPU Ludo race right in your browser!',
-    controls: 'Click Roll Dice',
   },
 ];
 
